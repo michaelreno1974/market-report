@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02 15:07",
+ "date": "2026-12-03 03:39",
  "index": [
   {
    "name": "上证指数",
@@ -21,56 +21,56 @@
   {
    "name": "计算机",
    "zdf": 3.83,
-   "zljlr": 50.122557,
+   "zljlr": 50.120506,
    "leader": "创意信息",
    "leader_zdf": 20.03
   },
   {
    "name": "电子",
    "zdf": 2.15,
-   "zljlr": 36.997663,
+   "zljlr": 37.025147,
    "leader": "燧原科技-U",
    "leader_zdf": 20.0
   },
   {
    "name": "通信",
    "zdf": 2.13,
-   "zljlr": 16.087937,
+   "zljlr": 16.101596,
    "leader": "南凌科技",
    "leader_zdf": 20.0
   },
   {
    "name": "国防军工",
    "zdf": 1.77,
-   "zljlr": 12.097679,
+   "zljlr": 12.106516000000001,
    "leader": "智明达",
    "leader_zdf": 20.0
   },
   {
    "name": "综合",
    "zdf": 1.4,
-   "zljlr": 0.29744699999999996,
+   "zljlr": 0.298621,
    "leader": "亚联发展",
    "leader_zdf": 4.07
   },
   {
    "name": "机械设备",
    "zdf": 1.35,
-   "zljlr": 23.538427,
+   "zljlr": 23.517684,
    "leader": "先锋电子",
    "leader_zdf": 10.02
   },
   {
    "name": "商贸零售",
    "zdf": 1.14,
-   "zljlr": 7.286494,
+   "zljlr": 7.272874000000001,
    "leader": "华致酒行",
    "leader_zdf": 11.65
   },
   {
    "name": "传媒",
    "zdf": 1.05,
-   "zljlr": -7.496192999999999,
+   "zljlr": -7.503649,
    "leader": "大晟文化",
    "leader_zdf": 10.07
   }
@@ -79,70 +79,70 @@
   {
    "name": "毫米波",
    "zdf": 4.97,
-   "zljlr": 15.819761999999999,
+   "zljlr": 15.822102,
    "leader": "创意信息",
    "leader_zdf": 20.03
   },
   {
    "name": "昨日连板",
    "zdf": 4.77,
-   "zljlr": -0.272268,
+   "zljlr": -0.281819,
    "leader": "黑芝麻",
    "leader_zdf": 10.08
   },
   {
    "name": "网络安全",
    "zdf": 4.67,
-   "zljlr": 51.037732,
+   "zljlr": 51.031119,
    "leader": "创意信息",
    "leader_zdf": 20.03
   },
   {
    "name": "交换机",
    "zdf": 4.63,
-   "zljlr": 17.452420999999998,
+   "zljlr": 17.443389,
    "leader": "中威电子",
    "leader_zdf": 20.0
   },
   {
    "name": "云计算",
    "zdf": 4.37,
-   "zljlr": 67.869691,
+   "zljlr": 67.846121,
    "leader": "创意信息",
    "leader_zdf": 20.03
   }
  ],
  "global": {
   "道琼斯": [
-   50935.3281,
-   0.22
+   51327.0586,
+   0.77
   ],
   "纳斯达克": [
-   24800.0467,
-   1.31
+   24736.8309,
+   -0.25
   ],
   "标普500": [
-   7404.2002,
-   0.81
+   7414.0601,
+   0.13
   ],
   "恒生指数": [
    22635.02,
-   -0.694
+   -0.603
   ],
   "国企指数": [
    7613.26,
-   -0.993
+   -0.921
   ],
   "美元/人民币": [
-   6.6576,
+   6.6607,
    0
   ],
   "纽约黄金": [
-   3630.627,
+   3690.247,
    0
   ],
   "纽约原油": [
-   87.181,
+   86.921,
    0
   ]
  },
@@ -237,13 +237,13 @@
   {
    "name": "白酒概念",
    "zdf": 1.83,
-   "zljlr": 9.576687,
+   "zljlr": 9.573992,
    "leader": "顺鑫农业"
   },
   {
    "name": "航运概念",
    "zdf": 0.52,
-   "zljlr": -0.8849239999999999,
+   "zljlr": -0.88245,
    "leader": "皖通科技"
   }
  ],
@@ -274,7 +274,7 @@
    "expma": {
     "ema20": 5.024
    },
-   "main_in_wan": -2307.0,
+   "main_in_wan": -899.0,
    "sector": "社会服务",
    "sector_zdf": 0.87,
    "sector_flow": -1.421318,
@@ -314,10 +314,10 @@
    "expma": {
     "ema20": 23.211
    },
-   "main_in_wan": -9176.0,
+   "main_in_wan": 6584.0,
    "sector": "电子",
    "sector_zdf": 2.15,
-   "sector_flow": 36.997663,
+   "sector_flow": 37.025147,
    "qty": 3100,
    "cost": 33.5224,
    "mv": 74834.0,
@@ -338,88 +338,88 @@
  },
  "news": [
   {
-   "title": "Zoom创始人袁征：巴菲特教会我两条宝贵经验",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrph9320229.shtml",
-   "time": "12-02 07:06",
+   "title": "特朗普与黄仁勋考虑周五在凤凰城共同露面",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9154336.shtml",
+   "time": "12-02 18:56",
    "media": "环球市场播报",
-   "intro": "视频会议软件公司Zoom创始人兼首席执行官袁征（Eric Subrah Yuan）发文悼念巴菲特： 得知世界今天失去了如此非凡的领袖、如此卓越的人——沃伦·巴菲特，我感到悲痛不已。"
+   "intro": "特朗普和英伟达首席执行官黄仁勋考虑周五在亚利桑那州访问期间共同公开露面。 两人能否共同露面取决于黄仁勋周四在参议院的公开听证会情况，相关安排尚未最终敲定。"
   },
   {
-   "title": "计晓辉获批担任建德湖商村镇银行行长、董事",
-   "url": "https://finance.sina.com.cn/jryx/bank/2026-12-02/doc-inkatrpa6853778.shtml",
-   "time": "12-02 07:04",
-   "media": "金融一线",
-   "intro": "12月2日金融一线消息，国家金融监督管理总局浙江监管局发布关于计晓辉建德湖商村镇银行行长任职资格的批复、关于计晓辉建德湖商村镇银行董事任职资格的批复..."
-  },
-  {
-   "title": "巴菲特辞世｜复盘其韩国股市投资：曾重仓三星电子斩获数亿美元收益",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpf2540788.shtml",
-   "time": "12-02 07:03",
+   "title": "美国财政部明年料发行万亿美元短期国库券 华尔街警告融资成本恐攀升",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkausyu9137662.shtml",
+   "time": "12-02 18:24",
    "media": "环球市场播报",
-   "intro": "伯克希尔・哈撒韦名誉董事长沃伦・巴菲特于当地时间1日辞世，享年96岁。他曾布局多笔韩国股票投资。2002至2004年间，他用个人资金买入了20家韩国企业的股票；同时..."
+   "intro": "华尔街策略师警告称，美国财政部准备明年通过发行短期国库券筹资逾1万亿美元，可能不得不为此付出更高的融资成本。 投资者越来越质疑..."
   },
   {
-   "title": "今日黄金：金价下探3585美元后企稳，强劲就业数据强化美联储加息预期",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpa6852225.shtml",
-   "time": "12-02 07:03",
+   "title": "城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml",
+   "time": "12-02 17:35",
    "media": "环球市场播报",
-   "intro": "12月2日，国际金价在亚洲交易时段探底回升。美国劳动力市场数据强于预期，进一步强化市场对美联储12月加息的预期，美债收益率上升持续压制黄金表现..."
+   "intro": "尽管投资者争相平仓拥挤的人工智能交易，导致股市持续动荡，但Millennium Management、Schonfeld Strategic Advisors和城堡上个月仍录得收益。"
   },
   {
-   "title": "【猪周期】能繁母猪3602万头、单季去化4.7%为近年最大：拐点为何还要等2027年",
-   "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-02/doc-inkatrph9316350.shtml",
-   "time": "12-02 07:02",
-   "media": "新浪基金",
-   "intro": "12月2日，畜牧养殖板块小幅回调。据Wind数据，截至12月2日14时42分，中证畜牧跌0.39%。畜牧养殖ETF招商（516670）成分股中，安迪苏、巨星农牧、京基智农、新希望..."
+   "title": "大客户依赖研究|前景无忧IPO：第一大客户收入占比远超同行可比公司均值 研发费用率最低",
+   "url": "https://finance.sina.com.cn/stock/observe/2026-12-03/doc-inkaunss6680270.shtml",
+   "time": "12-02 17:22",
+   "media": "新浪证券",
+   "intro": "出品：新浪财经上市公司研究院 作者：扈深北 截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。"
   },
   {
-   "title": "收评|国内期货主力合约涨多跌少，低硫燃料油（LU）涨超5%",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkatrpa6851547.shtml",
-   "time": "12-02 07:02",
-   "media": "市场资讯",
-   "intro": "2026年12月2日，国内期货主力合约涨多跌少，低硫燃料油（LU）涨超5%，SC原油涨近5%，集运欧线、液化石油气（LPG）、沪锡涨超4%，氢氧化锂涨近4%，沥青、对二甲苯..."
-  },
-  {
-   "title": "【看点】国产算力＋信创＋网安三线叠加：软件ETF招商(159899)盘中爆揽3600万！",
-   "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-02/doc-inkatrpk9510701.shtml",
-   "time": "12-02 07:01",
-   "media": "新浪基金",
-   "intro": "12月2日，软件板块大幅走强。据Wind数据，截至12月2日13时58分，软件指数涨4.06%。软件ETF招商（159899）盘中放量拉升，净流入约3600万元。"
-  },
-  {
-   "title": "Anthropic推出Apple Watch版Claude应用",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrph9314603.shtml",
-   "time": "12-02 07:01",
+   "title": "OpenAI向更多ChatGPT用户开放智能体Dots 力争扩大AI数字助理市场份额",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsz0748141.shtml",
+   "time": "12-02 17:04",
    "media": "环球市场播报",
-   "intro": "Anthropic今日将Claude扩展至Apple Watch平台，使Claude用户能够直接通过智能手表提问。 Apple Watch版Claude采用语音输入方式，用户可以开启新的语音对话..."
+   "intro": "OpenAI正向更多ChatGPT用户开放其全天候运行的人工智能（AI）智能体Dots，力图在快速增长的主动式AI数字助理市场占据更大份额。"
   },
   {
-   "title": "太空数据中心：SpaceX计划每年向太空发射价值190亿美元的芯片",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpf2536283.shtml",
-   "time": "12-02 06:59",
+   "title": "欧洲债市：德债走高 法国10年期收益率一度跌至两个月新低",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsv2455496.shtml",
+   "time": "12-02 17:00",
    "media": "环球市场播报",
-   "intro": "随着SpaceX着手建设实现其目标所需的供应链和基础设施，该公司计划发射多达100万颗轨道数据中心卫星的蓝图正逐渐清晰。"
+   "intro": "欧洲国家国债上涨，股市走弱提振了对避险资产的需求。法国国债走强，市场猜测法国总统选举中立场较不强硬的候选人可能有机会获胜。"
   },
   {
-   "title": "亚马逊推出最新开源模型Ergo",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpa6846386.shtml",
-   "time": "12-02 06:55",
+   "title": "摩根大通首席气候顾问：投资者担心“他们从未见过的事件”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9229632.shtml",
+   "time": "12-02 17:04",
    "media": "环球市场播报",
-   "intro": "亚马逊推出的新AI模型将使其能够与其他开源模型展开竞争，后者在寻求降低AI模型使用成本的企业中颇受欢迎。 亚马逊在拉斯维加斯举行的亚马逊云科技（AWS）年度re：Invent大..."
+   "intro": "野火、高温、洪水、龙卷风——它们正变得更加极端和频繁，并迅速被纳入房地产投资考量。由于降温能源成本以及保险成本上升，气候如今正显著影响资产价值。"
   },
   {
-   "title": "年内密集“补血”超160亿：信托业增资潮里的资本账本",
-   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-02/doc-inkatrph9309499.shtml",
-   "time": "12-02 06:57",
-   "media": "市场资讯",
-   "intro": "来源：每日财报 2026年走到年末，信托业在转型换挡升级中稳步前行。6月1日，信托业务“三分类”新规三年过渡期正式结束，行业彻底告别融资类和通道类的旧模式..."
-  },
-  {
-   "title": "埃克森美孚公布2027年经营目标：日产量500万桶油当量，计划回购200亿美元股票",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpk9505955.shtml",
-   "time": "12-02 06:54",
+   "title": "谷歌将投资170亿美元 在佐治亚州新建数据中心园区",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsv2449439.shtml",
+   "time": "12-02 16:54",
    "media": "环球市场播报",
-   "intro": "12月2日，埃克森美孚公布2027年产量及资本支出指引，预计上游油气日产量将达到约500万桶油当量，其中二叠纪盆地产量将达到每日200万桶油当量。"
+   "intro": "谷歌周三表示，计划投资170亿美元，在佐治亚州哥伦比亚县开发一个新的数据中心园区。这家科技巨头正扩大基础设施，以满足日益增长的计算能力需求。"
+  },
+  {
+   "title": "贝莱德推出混合型ETF 扩大私募市场准入",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsz0741666.shtml",
+   "time": "12-02 16:54",
+   "media": "环球市场播报",
+   "intro": "贝莱德正准备在一套新的基金结构下推出一系列策略，旨在让普通投资者也能进入私募市场。 这家资产管理公司周三向美国证券交易委员会提交了三项投资策略..."
+  },
+  {
+   "title": "特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml",
+   "time": "12-02 16:44",
+   "media": "环球市场播报",
+   "intro": "美国总统特朗普在华盛顿向记者发表讲话。 在被问及是否会鼓励商务部长卢特尼克就英伟达相关问题赴国会作证时，特朗普表示，他不需要鼓励卢特尼克..."
+  },
+  {
+   "title": "黄仁勋意外现身英伟达GTC大会 对离开两周说“抱歉”",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9221142.shtml",
+   "time": "12-02 16:44",
+   "media": "环球市场播报",
+   "intro": "英伟达首席执行官黄仁勋周三意外现身公司在华盛顿举行的年度GTC大会，并登台发言。不到一天前，他刚刚接受了美国议员超过11小时的质询。"
+  },
+  {
+   "title": "美国铜进口量骤降近半",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsz0738466.shtml",
+   "time": "12-02 16:37",
+   "media": "环球市场播报",
+   "intro": "美国11月铜进口量骤降近一半，因关税预期推动的大规模铜进口交易热潮逐渐降温，南美生产商越来越多地将铜运往亚洲等其他市场。"
   }
  ],
  "hold_news": [],
