@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16 01:55",
+ "date": "2026-12-16 08:36",
  "index": [
   {
    "name": "上证指数",
@@ -114,16 +114,16 @@
  ],
  "global": {
   "道琼斯": [
-   47831.5703,
-   -1.38
+   47713.5117,
+   -1.62
   ],
   "纳斯达克": [
-   23277.6906,
-   -0.13
+   23106.4269,
+   -0.87
   ],
   "标普500": [
-   6929.96,
-   -0.78
+   6893.46,
+   -1.3
   ],
   "恒生指数": [
    22050.17,
@@ -134,15 +134,15 @@
    -0.687
   ],
   "美元/人民币": [
-   6.7009,
+   6.7007,
    0
   ],
   "纽约黄金": [
-   3735.86,
+   3715.312,
    0
   ],
   "纽约原油": [
-   75.973,
+   75.523,
    0
   ]
  },
@@ -344,88 +344,88 @@
  },
  "news": [
   {
-   "title": "高盛料登顶美国股权融资承销榜 行业承销费收入不及纪录高点",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxff9512406.shtml",
-   "time": "12-15 17:34",
-   "media": "环球市场播报",
-   "intro": "随着人工智能（AI）热潮推动融资交易规模扩大，高盛集团有望在2026年美国股权资本市场承销业务中拔得头筹。 截至12月14日，在彭博涵盖美国首次公开募股（IPO）..."
+   "title": "华勤技术拟5.44亿元增资新加坡AC控股 取得其35.00%股权",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqax9320150.shtml",
+   "time": "12-16 00:36",
+   "media": "新浪港股",
+   "intro": "华勤技术（03296）发布公告，公司于2026年12月14日召开第二届董事会第四十二次会议，审议通过了关于对外投资暨关联交易的议案，公司全资子公司HQ TELECOM SINGAPORE PTE．..."
   },
   {
-   "title": "欧洲股市四连跌 建筑及银行股表现落后",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxff9507909.shtml",
-   "time": "12-15 17:21",
-   "media": "环球市场播报",
-   "intro": "欧洲股市连续第四个交易日下跌，建筑和银行等经济敏感板块表现最差。 斯托克欧洲600指数收跌1.2%。阿斯麦和西门子分别下跌1.4%和3.1%，成为拖累该指数的主要个股。"
+   "title": "BOSS直聘-W授出156.39万份股份奖励",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqav1898565.shtml",
+   "time": "12-16 00:35",
+   "media": "新浪港股",
+   "intro": "BOSS直聘-W（02076）发布公告，于2026年12月15日，本公司根据首次公开发售后股份计划，以受限制股份单位的形式向32名雇员（授出）授予总计156..."
   },
   {
-   "title": "摩根大通将明年末标普500指数目标位下调至7700点 创华尔街最低",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfc2036625.shtml",
-   "time": "12-15 17:16",
-   "media": "环球市场播报",
-   "intro": "根据摩根大通Dubravko Lakos-Bujas领衔的策略师团队给客户的报告，该行将标普500指数2027年底目标位从8200点大幅下调至7700点，为华尔街主要机构中最低的预测。"
+   "title": "海伟股份拟回购最多5000万港元的H股",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqax9318167.shtml",
+   "time": "12-16 00:34",
+   "media": "新浪港股",
+   "intro": "海伟股份（09609）公布，于2026年12月15日，公司拟不时于公开市场购回其H股，总值最多5000万港元。 董事会认为，于现况下进行股份购回可展示公司对自身业务及发展前景充满..."
   },
   {
-   "title": "防御性板块医疗保健板块有望录得连续第七个交易日收跌",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfe7261557.shtml",
-   "time": "12-15 16:56",
-   "media": "环球市场播报",
-   "intro": "周二医疗保健板块跑输大盘，医疗保健板块 ETF（XLV）或将迎来连续第七个交易日下跌，这是自 2024 年 12 月该指数连续八个交易日下挫之后的首次出现此种行情。"
+   "title": "联易融科技-W订立外汇掉期合约",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqax9317306.shtml",
+   "time": "12-16 00:33",
+   "media": "新浪港股",
+   "intro": "联易融科技-W（09959）发布公告，于2026年12月15日，公司的直接全资附属公司Linklogis HK与独立第三方招商银行订立外汇掉期合约，以主动管理其日常财资管理活动过程中的美..."
   },
   {
-   "title": "美国汽油价格跌至3月初以来最低，但12月中旬名义价格仍处于高位",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfe7261013.shtml",
-   "time": "12-15 17:06",
+   "title": "日本11月份出口同比增长11.5%，为2月以来最低增速",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehqca1296790.shtml",
+   "time": "12-16 00:32",
    "media": "环球市场播报",
-   "intro": "核心要点受近几周原油大幅抛售影响，美国汽油价格创下 3 月 6 日以来新低；柴油价格跌至 7 月 23 日以来最低。美国汽车协会（AAA）数据显示，即便不剔除通胀因素..."
+   "intro": "周三公布的官方数据显示，日本11月份出口同比增长11.5%，创下自2月以来的最低增速，表现不及市场预期。 这一增长幅度远低于路透社调查的分析师所给出的15.1%的平均预期值..."
   },
   {
-   "title": "空客大举扩建北卡罗来纳州工厂，提升美国境内机身部件产能",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfk1431306.shtml",
-   "time": "12-15 16:55",
-   "media": "环球市场播报",
-   "intro": "核心要点空客宣布将在北卡罗来纳州扩大 A350 宽体客机机身段的生产规模。该机型总装工作依旧在法国图卢兹完成。本次扩建项目建筑面积 36.5 万平方英尺..."
+   "title": "华夏文化科技回应股权高度集中 称能符合公众持股量规定",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqax9316302.shtml",
+   "time": "12-16 00:32",
+   "media": "新浪港股",
+   "intro": "华夏文化科技（01566）发布公告，公司注意到证券及期货事务监察委员会已于2026年12月15日刊发公告。根据可得资料及董事经作出一切合理查询后所深知，公司确认..."
   },
   {
-   "title": "OpenAI推出全新计算机交互产品，罗技股价下跌3%",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfe7256315.shtml",
-   "time": "12-15 16:44",
-   "media": "环球市场播报",
-   "intro": "周二，罗技（LOGI）股价下跌超 3%，诱因是 OpenAI 发布了名为 Skydive 的全新计算机交互产品，该产品依靠人工智能实现电脑自主操作。"
+   "title": "开拓药业-B获KT International Investment Limited增持2.5万股 每股作价1.54港元",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqax9314224.shtml",
+   "time": "12-16 00:30",
+   "media": "新浪港股",
+   "intro": "香港联交所最新数据显示，12月11日，KT International Investment Limited增持开拓药业-B（09939）2.5万股，每股作价1.54港元，总金额约为3.85万港元。"
   },
   {
-   "title": "道琼斯指数年内收益转负",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxff9493359.shtml",
-   "time": "12-15 16:40",
-   "media": "环球市场播报",
-   "intro": "周二道琼斯工业平均指数下跌，该指数大概率将以年内收跌收官。 由 30 只成分股构成的道指最新下跌约 500 点，跌幅 1%，年内收益率转为‑0.1%。"
+   "title": "中国港能获简志坚增持100万股 每股作价约0.34港元",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqax9313570.shtml",
+   "time": "12-16 00:29",
+   "media": "新浪港股",
+   "intro": "香港联交所最新数据显示，12月14日，简志坚增持中国港能（00931）100.00万股，每股作价0.3413港元，总金额约为34.13万港元。增持后最新持股数目约为52.78亿股..."
   },
   {
-   "title": "DoorDash并购案遭到国会民主党议员审查",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfk1424633.shtml",
-   "time": "12-15 16:43",
-   "media": "环球市场播报",
-   "intro": "沃伦参议员牵头，对这笔170亿美元收购Instacart的交易提出质询美国司法部正审查 DoorDash 收购 Instacart 提案，评估反垄断风险内容概要：以伊丽莎白・沃伦参议员为首的民..."
+   "title": "健世科技-B获潘斐增持2.68万股 每股作价约6.01港元",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqca1292875.shtml",
+   "time": "12-16 00:28",
+   "media": "新浪港股",
+   "intro": "香港联交所最新数据显示，12月10日，潘斐增持健世科技-B（09877）2.68万股，每股作价6.0076港元，总金额约为16.10万港元。增持后最新持股数目约为6362.11万股..."
   },
   {
-   "title": "曼哈顿高端写字楼市场迈入新一轮黄金时代",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfc2008783.shtml",
-   "time": "12-15 16:20",
-   "media": "环球市场播报",
-   "intro": "疫情后多年近乎断供，租金创历史新高、需求火爆，催生数十亿美元开发项目曼哈顿顶级地标写字楼空置率已低于疫情前水平内容概要：曼哈顿高端写字楼租金创下纪录..."
+   "title": "易方达“寻人”认领逾6亿元基金资产 公募产品“沉睡”份额如何“唤醒”？",
+   "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-16/doc-inkehqav1890901.shtml",
+   "time": "12-16 00:29",
+   "media": "上海证券报",
+   "intro": "12月15日，易方达基金发布公告，面向4只“封转开”基金中尚未办理确权的持有人发出“寻人启事”。目前，4只基金仍有2.23万名持有人未确权，对应份额的资产净值超过6亿元。"
   },
   {
-   "title": "通用汽车领导层大调整，CEO继任问题成为焦点",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfc2006653.shtml",
-   "time": "12-15 16:09",
-   "media": "环球市场播报",
-   "intro": "车企任命马克・罗伊斯为副董事长、斯特林・安德森为总裁，继任董事长兼 CEO 玛丽・博拉的竞争格局浮出水面通用汽车任命马克・罗伊斯担任副董事长..."
+   "title": "国药控股获Lazard Asset Management LLC增持5.12万股 每股作价约17.58港元",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-16/doc-inkehqca1292202.shtml",
+   "time": "12-16 00:27",
+   "media": "新浪港股",
+   "intro": "香港联交所最新数据显示，12月9日，Lazard Asset Management LLC增持国药控股（01099）5.12万股，每股作价17.5816港元，总金额约为90.02万港元。"
   },
   {
-   "title": "肯尼迪机场滑行道两架客机发生碰撞",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfc2004803.shtml",
-   "time": "12-15 16:09",
-   "media": "环球市场播报",
-   "intro": "一架飞机倒车时撞上另一架，机坪事故造成三人受伤社交媒体视频截图，记录碰撞瞬间内容概要：周二凌晨，两架飞机在纽约肯尼迪国际机场滑行道发生碰撞。"
+   "title": "18家银行被罚：电话扰民式营销该收手了",
+   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-16/doc-inkehqaw7074399.shtml",
+   "time": "12-16 00:27",
+   "media": "新京报",
+   "intro": "当指标成为目标，便不再有效。 接到银行推销贷款、信用卡、理财产品的电话，不少人的第一反应是挂断。但很少有人知道，电话那头的银行员工..."
   }
  ],
  "hold_news": [],
