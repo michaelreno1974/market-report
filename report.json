@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17 19:09",
+ "date": "2026-12-17 23:56",
  "index": [
   {
    "name": "上证指数",
@@ -114,16 +114,16 @@
  ],
  "global": {
   "道琼斯": [
-   47916.4219,
-   0.43
+   48648.5898,
+   1.53
   ],
   "纳斯达克": [
-   23448.4985,
-   1.48
+   24143.5964,
+   2.96
   ],
   "标普500": [
-   6974.0801,
-   1.17
+   7132.6699,
+   2.27
   ],
   "恒生指数": [
    21842.3,
@@ -134,15 +134,15 @@
    -0.203
   ],
   "美元/人民币": [
-   6.7062,
+   6.7052,
    0
   ],
   "纽约黄金": [
-   3697.411,
+   3691.202,
    0
   ],
   "纽约原油": [
-   79.49,
+   80.625,
    0
   ]
  },
@@ -373,88 +373,88 @@
  },
  "news": [
   {
-   "title": "可口可乐与CCEP签署北欧装瓶特许经营权扩张意向书，拟于2029年接管丹麦与芬兰业务",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvx0303152.shtml",
-   "time": "12-17 11:06",
+   "title": "Stellantis股价创出新低，投资者质疑其扭亏计划",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenmmh0832625.shtml",
+   "time": "12-17 15:49",
    "media": "环球市场播报",
-   "intro": "当地时间12月17日，可口可乐公司（The Coca-Cola Company）与可口可乐欧太合作伙伴（Coca-Cola Europacific Partners，简称CCEP）发布联合新闻稿称..."
+   "intro": "要点Jeep 制造商 Stellantis 市值已被竞争对手雷诺反超；其股价今年累计暴跌超过 72%，创下 2021 年合并成立以来的最低水平。Stellantis 计划临时停产北美工厂..."
   },
   {
-   "title": "百济神州总裁吴晓滨拟减持1.7亿元 | 药财局",
-   "url": "https://finance.sina.com.cn/china/2026-12-17/doc-inkemyvx0298124.shtml",
-   "time": "12-17 10:57",
-   "media": "新浪财经",
-   "intro": "整理 | 《药财局》栏目 马世雯  政策监管 国家卫健委：“十五五”期间规划全国新增配置大型医用设备4009台 12月16日，国家卫健委发布《国家卫生健康委关于印发“十五五”大型医..."
+   "title": "莫迪的大型贸易协议或推动印度成为2万亿美元出口强国",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenmkz1428753.shtml",
+   "time": "12-17 15:37",
+   "media": "环球市场播报",
+   "intro": "要点本周，印度与美国、欧盟这两大主要贸易伙伴达成贸易协议。这些协议有望在印度以国内消费为导向的经济基础上，通过扩大出口进一步发展。"
   },
   {
-   "title": "红利基金年内分红超100亿，年轻人加入“收息佬”行列",
-   "url": "https://finance.sina.com.cn/money/2026-12-17/doc-inkemupz0428231.shtml",
-   "time": "12-17 10:57",
+   "title": "突然，加息25个基点！集体拉升！欧美股市，什么情况？",
+   "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-17/doc-inkenfcc1557729.shtml",
+   "time": "12-17 15:27",
+   "media": "券商中国",
+   "intro": "今夜，欧洲央行动手了！北京时间12月17日晚间，欧洲央行宣布加息25个基点，符合市场预期。此次加息后，存款机制利率升至2.75%，为2025年1月以来新高；主要再融资利率和边际..."
+  },
+  {
+   "title": "2026年房地产科技融资下滑，但建筑科技成为明确赢家",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcc1546860.shtml",
+   "time": "12-17 15:05",
+   "media": "环球市场播报",
+   "intro": "要点2026 年房地产科技（Proptech）风险投资大幅下降，但建筑科技是融资亮点。截至 12 月 2 日，房地产科技与创新中心（CRETI）追踪到全球 401..."
+  },
+  {
+   "title": "“沙丘日”：迪士尼与华纳兄弟在好莱坞备受期待的开画周末正面交锋",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcc1545716.shtml",
+   "time": "12-17 15:06",
+   "media": "环球市场播报",
+   "intro": "要点周五，《复仇者联盟：末日》和《沙丘：第三部》将同时上映。《复仇者联盟：末日》在《沙丘：第三部》已经锁定该档期后进入这一日期..."
+  },
+  {
+   "title": "美光拟投资250亿美元在纽约州建设高带宽存储器先进封装基地",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfck0946299.shtml",
+   "time": "12-17 14:58",
+   "media": "环球市场播报",
+   "intro": "美光计划在纽约州Marcy投资250亿美元，建设其在美国的首座先进封装工厂，用于未来的高带宽存储器（HBM）产品。 该厂将创造1.8万个就业岗位，其中包括3000个直接就业岗位。"
+  },
+  {
+   "title": "欧洲央行跟随美联储加息，英国央行意外按兵不动",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfce6410856.shtml",
+   "time": "12-17 15:07",
+   "media": "环球市场播报",
+   "intro": "要点欧洲央行将关键存款利率上调 25 个基点至 2.75%，符合市场预期。这是欧洲央行 2026 年第三次加息。欧洲央行工作人员预测，2026 年和 2027 年通胀平均为 3.1%..."
+  },
+  {
+   "title": "Kraken母公司押注代币化，助力非上市企业无需IPO即可融资",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfck0943631.shtml",
+   "time": "12-17 14:54",
+   "media": "环球市场播报",
+   "intro": "Payward旗下xPO平台将代币化股票业务拓展至私募市场，已有三家公司计划成为首批发行方，合计融资目标超过10亿美元。 加密货币交易所Kraken的母公司Payward正将其代币化股票..."
+  },
+  {
+   "title": "日本央行利率决议前日元大涨 交易员密切关注汇市干预风险",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfce6408900.shtml",
+   "time": "12-17 14:54",
+   "media": "环球市场播报",
+   "intro": "日元兑美元大幅走强，在日本央行预计将加息之际，交易员神经紧绷，密切关注汇市干预风险。 周四纽约早盘，日元兑美元一度上涨0.7%至161.05日元兑1美元..."
+  },
+  {
+   "title": "Epic Games指控苹果隐瞒数百份App Store相关文件",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcw6875858.shtml",
+   "time": "12-17 14:49",
+   "media": "环球市场播报",
+   "intro": "Epic Games称，苹果隐瞒了数百份可能揭示其App Store盈利情况的文件。 Epic在周三提交的一份法庭文件中表示，该公司在苹果认定与案件无关的文件中..."
+  },
+  {
+   "title": "千亿基金换帅！主动权益五年亏114亿，过半产品收益为负",
+   "url": "https://finance.sina.com.cn/money/fund/jjyj/2026-12-17/doc-inkenfck0942846.shtml",
+   "time": "12-17 14:53",
    "media": "市场资讯",
-   "intro": "Wind数据显示，截至12月14日，全市场217只红利基金（按初始基金计算）年内分红超1300次，派现超100亿元，远超2025年全年的80.14亿元。"
+   "intro": "来源：金观社 12月10日，交银施罗德基金宣布袁庆伟出任董事长、法定代表人，并在新任总经理到任前代行总经理职责。 交银施罗德基金成立于2005年8月，股东为交通银行..."
   },
   {
-   "title": "金祥国际:原油波动传导通胀预期",
-   "url": "https://finance.sina.com.cn/money/future/roll/2026-12-17/doc-inkemupz0427824.shtml",
-   "time": "12-17 10:55",
-   "media": "市场资讯",
-   "intro": "12月17月，原油近期在低位附近反复，布伦特近月合约一度报83.48美元，WTI约76.24美元。金祥国际按日内表现分析称，部分航运恢复使即时供给担忧缓和..."
-  },
-  {
-   "title": "高汇平台:航运恢复缓和即时担忧",
-   "url": "https://finance.sina.com.cn/money/future/roll/2026-12-17/doc-inkemupk6517822.shtml",
-   "time": "12-17 10:54",
-   "media": "市场资讯",
-   "intro": "12月17月，原油近期在低位附近反复，布伦特近月合约一度报83.48美元，WTI约76.24美元。高汇平台在成交变化中提到，部分航运恢复使即时供给担忧缓和..."
-  },
-  {
-   "title": "WeTrade:金银比变化映射风险偏好",
-   "url": "https://finance.sina.com.cn/money/future/roll/2026-12-17/doc-inkemupz0426497.shtml",
-   "time": "12-17 10:52",
-   "media": "市场资讯",
-   "intro": "12月17月，最新周度数据表明，商业原油库存减少210万桶，降至4.225亿桶，较五年均值仅低约1%。WeTrade就价格分化表示，库存变化虽给油价提供了盘中支撑..."
-  },
-  {
-   "title": "OEXN:美元走强重估贵金属节奏",
-   "url": "https://finance.sina.com.cn/money/future/roll/2026-12-17/doc-inkemupi1623847.shtml",
-   "time": "12-17 10:51",
-   "media": "市场资讯",
-   "intro": "12月17月，原油近期在低位附近反复，布伦特近月合约一度报83.48美元，WTI约76.24美元。OEXN从交易节奏观察到，部分航运恢复使即时供给担忧缓和..."
-  },
-  {
-   "title": "中化国际发股收购南通星辰，华泰联合证券担任财务顾问",
-   "url": "https://finance.sina.com.cn/stock/enterprise/cn/2026-12-17/doc-inkemupk6516102.shtml",
-   "time": "12-17 10:51",
-   "media": "新浪证券",
-   "intro": "近日，中化国际（控股）股份有限公司（600500.SH，以下简称“中化国际”）发行股份购买南通星辰合成材料有限公司100%股权顺利完成新增股份登记上市..."
-  },
-  {
-   "title": "Moneta Markets外汇:收益率上行压低金属估值",
-   "url": "https://finance.sina.com.cn/money/future/roll/2026-12-17/doc-inkemupq1024251.shtml",
-   "time": "12-17 10:49",
-   "media": "市场资讯",
-   "intro": "12月17月，周三贵金属交易转弱，现货黄金一度跌至每盎司3659美元，白银报42.26美元。Moneta Markets外汇在数据变化中说明，美元触及年内高位、长端收益率抬升..."
-  },
-  {
-   "title": "Mhmarkets迈汇:白银波动放大市场分歧",
-   "url": "https://finance.sina.com.cn/money/future/roll/2026-12-17/doc-inkemupi1621660.shtml",
-   "time": "12-17 10:48",
-   "media": "市场资讯",
-   "intro": "12月17月，最新周度数据表明，商业原油库存减少210万桶，降至4.225亿桶，较五年均值仅低约1%。Mhmarkets迈汇依据最新报价提到，库存变化虽给油价提供了盘中支撑..."
-  },
-  {
-   "title": "Mega安汇:近月价差收敛重塑判断",
-   "url": "https://finance.sina.com.cn/money/future/roll/2026-12-17/doc-inkemupz0422755.shtml",
-   "time": "12-17 10:46",
-   "media": "市场资讯",
-   "intro": "12月17月，最新周度数据表明，商业原油库存减少210万桶，降至4.225亿桶，较五年均值仅低约1%。Mega安汇对关键数据解释称，库存变化虽给油价提供了盘中支撑..."
-  },
-  {
-   "title": "三大指数震荡分化，科技主线未散，通信、消费电子等板块走强| 华宝基金3A日报（2026.12.17）",
-   "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-17/doc-inkemupi1619450.shtml",
-   "time": "12-17 10:45",
-   "media": "新浪基金",
-   "intro": ""
+   "title": "摩根大通为服务超级富豪的理财顾问配备一支AI智能体小分队",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcc1533467.shtml",
+   "time": "12-17 14:43",
+   "media": "环球市场播报",
+   "intro": "摩根大通正在推出一个全新的人工智能平台，为旗下近1.1万名财富管理顾问每人配备超过25个专业AI智能体，以提高员工的工作效率。"
   }
  ],
  "hold_news": [],
