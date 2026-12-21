@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21 20:09",
+ "date": "2026-12-22 03:17",
  "index": [
   {
    "name": "上证指数",
@@ -114,16 +114,16 @@
  ],
  "global": {
   "道琼斯": [
-   49574.6289,
-   1.23
+   49749.8711,
+   0.35
   ],
   "纳斯达克": [
-   24888.1794,
-   1.92
+   24950.1164,
+   0.25
   ],
   "标普500": [
-   7301.3301,
-   1.46
+   7335.3198,
+   0.47
   ],
   "恒生指数": [
    22037.53,
@@ -134,48 +134,19 @@
    1.178
   ],
   "美元/人民币": [
-   6.704,
+   6.7062,
    0
   ],
   "纽约黄金": [
-   3656.874,
+   3637.044,
    0
   ],
   "纽约原油": [
-   81.038,
+   81.473,
    0
   ]
  },
- "futures": [
-  {
-   "prod": "IF",
-   "main": "IF2703",
-   "net20": -13093,
-   "citic_net": 8217,
-   "citic_dnet": -1400
-  },
-  {
-   "prod": "IH",
-   "main": "IH2703",
-   "net20": -8343,
-   "citic_net": 6416,
-   "citic_dnet": -65
-  },
-  {
-   "prod": "IC",
-   "main": "IC2703",
-   "net20": -8558,
-   "citic_net": 5941,
-   "citic_dnet": 437
-  },
-  {
-   "prod": "IM",
-   "main": "IM2703",
-   "net20": -25224,
-   "citic_net": 7709,
-   "citic_dnet": 653
-  }
- ],
+ "futures": [],
  "picks": [
   {
    "code": "300465",
@@ -373,88 +344,88 @@
  },
  "news": [
   {
-   "title": "2027年会重新出现6%的定期存单吗？需要满足什么条件",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewzhu1235820.shtml",
-   "time": "12-21 12:07",
+   "title": "Hugging Face CEO：推动审查与英伟达的交易是错误之举",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsek2839821.shtml",
+   "time": "12-21 19:15",
    "media": "环球市场播报",
-   "intro": "目前最高定期存单利率已超过 5%。如果美联储再次加息，存单利率还能涨到多高？ 2027 年美联储可能多次加息的预期，让定期存单投资者的前景更加乐观。"
+   "intro": "Hugging Face首席执行官Clement Delangue在X上发帖称，他愿意与美国联邦参议员伊丽莎白·沃伦会面，讨论她呼吁美国司法部审查Hugging Face与英伟达交易一事。"
   },
   {
-   "title": "ST启设两年年报虚假记载，股民索赔启动",
-   "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-21/doc-inkewzhs3003249.shtml",
-   "time": "12-21 12:06",
-   "media": "市场资讯",
-   "intro": "2026年12月19日，ST启设（300500）披露《关于收到中国证券监督管理委员会江苏监管局〈行政处罚决定书〉的公告》（2026-050），公司于12月18日收到江苏证监局《行政处罚决定..."
-  },
-  {
-   "title": "压降1.63万亿！同业存单备案额度六年来首次收缩，今年使用率仅66%",
-   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-21/doc-inkewzhq8611303.shtml",
-   "time": "12-21 12:06",
-   "media": "市场资讯",
-   "intro": "财联社12月21日讯（编辑 杨斌） 同业存单过往作为主动负债工具，深得银行青睐。不过，在今年同业存单管理办法改革后，银行似乎对发行同业存单不再“感冒”。"
-  },
-  {
-   "title": "村镇银行今年改革步入收官，汇丰旗下最后3家启动业务转让，年内多家银行实现“清零”",
-   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-21/doc-inkewzhs3001809.shtml",
-   "time": "12-21 12:05",
-   "media": "市场资讯",
-   "intro": "财联社12月21日讯（记者 邹俊涛） 随着年底临近，2026年的村镇银行改革步入收官阶段。继多家国有大行和股份行之后，仅存的外资系村行也将全面退出该领域。"
-  },
-  {
-   "title": "X 世代为退休焦虑不安",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewzhu1233342.shtml",
-   "time": "12-21 12:03",
+   "title": "报道：美军周一在伊拉克发动了一轮打击",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexseh8476681.shtml",
+   "time": "12-21 19:10",
    "media": "环球市场播报",
-   "intro": "丹尼尔・德维塞 《今日美国》 X 世代对退休的恐慌程度，仿佛此前从没有人退休过。 三项最新调查显示，在财务安全感和退休准备方面，X 世代的焦虑程度在各代人中位居首位。"
+   "intro": "Axios一名记者在X平台上援引一位未具名美国官员的话称，美国周一在伊拉克发动了军事打击。 据该记者发布的另一条帖文，伊朗方面有人员受伤。"
   },
   {
-   "title": "突发！艾布鲁股遭立案，股价年内已腰斩",
-   "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-21/doc-inkewzhs3000907.shtml",
-   "time": "12-21 12:04",
-   "media": "市场资讯",
-   "intro": "监管出击，艾布鲁（301259）发布公告称，当日收到中国证监会《立案告知书》，因公司涉嫌信息披露违法违规，证监会决定对公司立案。"
-  },
-  {
-   "title": "英伟达130亿美元收购Hugging Face的交易将由欧盟统一审查",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewzhm7602911.shtml",
-   "time": "12-21 11:55",
+   "title": "纽约汇市：美元兑主要货币全线走弱 市场交投持续清淡",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsek2839237.shtml",
+   "time": "12-21 19:13",
    "media": "环球市场播报",
-   "intro": "尽管拟议收购Hugging Face的交易未达到欧盟常规并购审查门槛，英伟达仍请求欧盟委员会对该交易进行审查。 欧盟委员会表示，英伟达根据欧盟并购法规提交了移交审查申请。"
+   "intro": "美元走低，本周交易日因假期而缩短，周初市场交投趋淡，随着年末临近，一周隐含波动率也有所回落。 彭博美元即期指数下跌0.3%，上周一度触及2025年4月以来最高水平。"
   },
   {
-   "title": "强筹资、严鉴定、优服务，推动长护险高质量发展",
-   "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkewzhu1231675.shtml",
-   "time": "12-21 12:03",
-   "media": "一财网",
-   "intro": "提升筹资能力，核心在于应参尽参，尽可能扩大参保人数，以更广的覆盖面增强基金共济能力和抗风险能力。 长期护理保险是应对人口老龄化、健全社会保障体系的重要制度安排..."
+   "title": "欧洲股市连续第三日上涨 国防股和卡车制造商领涨",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsek2836990.shtml",
+   "time": "12-21 19:10",
+   "media": "环球市场播报",
+   "intro": "欧洲股市新一周伊始有所上涨，本周交易时间将因假期而缩短，国防股和卡车制造商股价表现优异。 斯托克欧洲600指数收盘上涨0.5%，连续第三个交易日上涨。"
   },
   {
-   "title": "年末债市筹码“乾坤大挪移”：险资1110亿抢筹 券商止盈净卖出超千亿",
-   "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkewzhu1228479.shtml",
-   "time": "12-21 12:04",
-   "media": "市场资讯",
-   "intro": "财联社12月21日讯（编辑 李响） 年末之际，债市在历史低位悄然完成一轮筹码交换。 财联社从业内人士处获悉，保险机构单周（12月14日至18日）净买入各类现券1110亿元..."
+   "title": "Anthropic入指行情退潮 股价因获利回吐而重挫",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsec7442706.shtml",
+   "time": "12-21 19:07",
+   "media": "环球市场播报",
+   "intro": "Anthropic PBC股价周一大幅下挫，因投资者在该股被纳入纳斯达克100指数前连续六个交易日累计上涨33%后获利了结。 纽约时间周一午间，该股下跌约10%..."
   },
   {
-   "title": "突发利空！百傲化学拟被罚200万元并将被“ST”，明日停牌一天",
-   "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkewzhs2992615.shtml",
-   "time": "12-21 12:03",
-   "media": "每日经济新闻",
-   "intro": "每经记者|陈俊杰每经编辑|张益铭 12月21日晚间，百傲化学（SH603360，股价13.13元）公告称，公司当日收到大连证监局《行政处罚事先告知书》。"
+   "title": "英国Imperial Brands拒绝Altria和日本烟草近290亿英镑收购报价",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexseh8475238.shtml",
+   "time": "12-21 19:08",
+   "media": "环球市场播报",
+   "intro": "Imperial Brands Plc拒绝了Altria和日本烟草提出的第四次收购报价，这份报价金额接近290亿英镑（370亿美元），公司称上调后的报价仍低估了这家英国公司的价值。"
   },
   {
-   "title": "12月22日22时开抢！羊年贺岁纪念币、纪念钞来了",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewzhm7599944.shtml",
-   "time": "12-21 12:09",
-   "media": "新京报",
-   "intro": "羊年贺岁纪念币、纪念钞来了，自2026年12月22日起接受预约。 贝壳财经记者了解到，工商银行、建设银行等多家银行已在手机App上开通了预约通道。"
+   "title": "叫板谷歌翻译！瑞士隐私巨头Proton推出私密在线翻译服务Proton Translate",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsen1065647.shtml",
+   "time": "12-21 18:09",
+   "media": "环球市场播报",
+   "intro": "美东时间周一，由非营利基金会控制、主打隐私保护的瑞士科技公司Proton正式发布了其最新软件产品——隐私保护在线翻译工具“Proton Translate”。"
   },
   {
-   "title": "ETF日报：市场由存量资金主导，短期以震荡为主，可关注科技板块逢低布局的机会",
-   "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-21/doc-inkewzhs2991268.shtml",
-   "time": "12-21 11:48",
-   "media": "新浪基金",
-   "intro": "12月21日，A股走出普涨行情，但指数之间分化明显：中小盘与成长风格领跑，权重蓝筹与红利板块小幅回落。上证指数微涨0.12%收报3624.26点，深证成指、创业板指分别上涨1..."
+   "title": "欧洲债市：德国和英国国债收窄跌幅 表现优于美国国债",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwk8554449.shtml",
+   "time": "12-21 17:21",
+   "media": "环球市场播报",
+   "intro": "随着Anthropic拖累纳斯达克100指数走低、油价回吐涨幅，德国和英国国债收窄跌幅，表现优于美国国债。法国和比利时国债表现略逊于欧元区其他国家国债..."
+  },
+  {
+   "title": "艾森科特称伊朗问题将是与特朗普会晤的主要议题",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7527506.shtml",
+   "time": "12-21 17:24",
+   "media": "环球市场播报",
+   "intro": "以色列总理加迪·艾森科特表示，伊朗将是他即将于周二与美国总统唐纳德·特朗普会晤的主要议题。 艾森科特在以色列议会举行的Yashar党团会议上表示..."
+  },
+  {
+   "title": "从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwn2919407.shtml",
+   "time": "12-21 17:24",
+   "media": "环球市场播报",
+   "intro": "华尔街让比特币变得更容易买入，却没有让持有比特币变得不那么痛苦。 美国现货交易所交易基金（ETF）推出近三年后，比特币正迈向近20年交易历史上首次连续两年下跌。"
+  },
+  {
+   "title": "SpaceX股票提前到账“特朗普账户”，马斯克承诺等额配捐且按月持续发放",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7523874.shtml",
+   "time": "12-21 17:11",
+   "media": "环球市场播报",
+   "intro": "美东时间周一，“特朗普账户”（Trump Accounts）持有人开始陆续收到SpaceX股票。这比市场预期及公司CEO埃隆·马斯克上周暗示的时间有所提前..."
+  },
+  {
+   "title": "AST SpaceMobile与美国三大电信巨头达成合作，股价大涨16%",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwk8543147.shtml",
+   "time": "12-21 16:59",
+   "media": "环球市场播报",
+   "intro": "卫星蜂窝网络公司 AST SpaceMobile（股票代码：ASTS）周一股价大涨。此前，公司宣布与美国最大的几家移动运营商建立新的合作关系。"
   }
  ],
  "hold_news": [],
