@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26 23:48",
+ "date": "2026-12-27 11:51",
  "index": [
   {
    "name": "上证指数",
@@ -314,88 +314,88 @@
  },
  "news": [
   {
-   "title": "智利矿业部长：英美资源集团尚不满足铜矿复产条件",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfnrfz6352107.shtml",
-   "time": "12-26 15:47",
+   "title": "机构：HBM需求不再高度依赖英伟达 三星、海力士竞争将加剧",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwzi5310153.shtml",
+   "time": "12-27 03:51",
    "media": "环球市场播报",
-   "intro": "智利矿业部长表示，即便当局已经解除因环境危机出台的灌溉与食品限制措施，英美资源集团仍远未达到铜矿复产要求。 洛斯布朗塞斯矿俯瞰圣地亚哥，自11月下旬以来..."
+   "intro": "市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比，将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。"
   },
   {
-   "title": "“女股神”木头姐最新发声：AI革命才刚刚开始，芯片短缺还将持续相当长一段时间",
-   "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-26/doc-inkfnrfx5753538.shtml",
-   "time": "12-26 14:56",
+   "title": "韩国央行公布明年政策路线图 删除“可能继续加息”表述",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwzp0817109.shtml",
+   "time": "12-27 03:35",
+   "media": "环球市场播报",
+   "intro": "韩国央行表示，将依据通胀、经济增长和金融稳定情况确定明年利率走向，同时删除了有关可能进一步加息的表述。 韩国央行在2027年政策方向声明中称：“受累积成本压力持续传导..."
+  },
+  {
+   "title": "两党议员警告特朗普：对古巴采取军事行动或违宪",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpstp5995711.shtml",
+   "time": "12-27 03:32",
+   "media": "环球市场播报",
+   "intro": "美国两党国会议员纷纷提醒特朗普政府，不要针对古巴实施潜在军事行动，称未经国会批准采取这类行动可能违反宪法。 肯塔基州共和党参议员兰德·保罗周六在X平台发文：“能不能..."
+  },
+  {
+   "title": "8000亿韩元！三星电机加码MLCC",
+   "url": "https://finance.sina.com.cn/stock/2026-12-27/doc-inkfpstm5410026.shtml",
+   "time": "12-27 02:58",
+   "media": "市场资讯",
+   "intro": "来源：半导体行业观察 供应短缺之下决定大规模投资：扩建工厂，规模超过去年全年投资额；明年一季度动工，2028 年量产；同步扩大国内外基地产能。"
+  },
+  {
+   "title": "“超额”神话褪色，量化私募“逆风局”怎么打？",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstm5377795.shtml",
+   "time": "12-27 02:38",
+   "media": "市场资讯",
+   "intro": "【导读】量化私募超额收益阶段性承压，行业转向“拼深度” 来源：中国基金报 记者 孙越 回顾2026年，量化私募走过一条陡峭的“分水岭”。"
+  },
+  {
+   "title": "2026全球股市盘点：赛道风口不再稳赚 多只明星股大起大落",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9879800.shtml",
+   "time": "12-27 01:25",
+   "media": "环球市场播报",
+   "intro": "假设一名投资者在美国股市今年首个交易日，也就是1月2日，分别拿出100万韩元买入莫德纳与英伟达股票。截至24日，仅考虑股价变动、不计汇率波动..."
+  },
+  {
+   "title": "吴晓波：AI闪耀中国2026（年度演讲全文）",
+   "url": "https://finance.sina.com.cn/stock/2026-12-27/doc-inkfpste6054722.shtml",
+   "time": "12-27 01:20",
+   "media": "市场资讯",
+   "intro": "“在即将到来的2027年，我们大概需要具备四种能力：提出真正的问题，率先学习工具，打破认知边界，重建专业能力。” 文 /巴九灵（来源：吴晓波频道） 非常高兴..."
+  },
+  {
+   "title": "马斯克发文回忆与任宇翔做室友 任宇翔：当时一路自驾横穿美国 无话不谈",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9860543.shtml",
+   "time": "12-27 01:02",
+   "media": "环球市场播报",
+   "intro": "25日，埃隆·马斯克转发一条有关中国室友任宇翔采访的推文。采访中，任宇翔谈及马斯克在1995年的创业心路历程。 马斯克对此表示：“罗宾（任宇翔）和我是好友..."
+  },
+  {
+   "title": "中证协最新报告！涉及“国家队”持仓",
+   "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfpssv9857584.shtml",
+   "time": "12-27 01:49",
    "media": "券商中国",
-   "intro": "“女股神”凯茜·伍德最新发声！ 北京时间12月26日晚间，暗盘市场AI硬件股集体拉升。截至券商中国记者发稿，英伟达暗盘涨近1%，美光科技涨近0.6%，超威半导体、英特尔..."
+   "intro": "券商中国记者获悉，中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》（下称文章）。文章由中证协首席经济学家（发展战略）专业委员会供稿。"
   },
   {
-   "title": "春华资本10亿美元接续基金，拟接盘字节跳动老股，ADIA领投",
-   "url": "https://finance.sina.com.cn/stock/stockzmt/2026-12-26/doc-inkfnrfx5712853.shtml",
-   "time": "12-26 13:48",
-   "media": "市场资讯",
-   "intro": "瑞恩资本RyanbenCapital 12月22日，春华资本（Primavera Capital）宣布，为旗下第三期美元旗舰基金设立一只规模10亿美元的多资产接续基金。"
+   "title": "精品茅台、茅台1935回升 青花汾20、习酒君品明显反弹 国窖1573、青花郎重跌 白酒总价六连阴创17天新低",
+   "url": "https://finance.sina.com.cn/chanjing/jync/2026-12-27/doc-inkfpstp5927129.shtml",
+   "time": "12-27 00:48",
+   "media": "酒业内参",
+   "intro": "新浪财经“酒价内参”过去24小时收集的数据显示，12月27日中国白酒业12大单品的终端零售均价七涨五跌，上涨酒品的数量略占优势，但下跌端累计跌幅略微超出..."
   },
   {
-   "title": "华金策略邓利军：短期市场担忧的因素可能逐步改善",
-   "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-26/doc-inkfnkyc6382289.shtml",
-   "time": "12-26 12:49",
-   "media": "市场资讯",
-   "intro": "华金策略研究 投资要点 🔷短期市场担忧的因素可能逐步改善。（1）短期对基本面的担忧可能逐步改善。一是当前股债价格可能已较充分反映了基本面偏弱的预期。"
-  },
-  {
-   "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
-   "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-26/doc-inkfnkxu6430451.shtml",
-   "time": "12-26 11:18",
-   "media": "智通财经APP",
-   "intro": "存储周期的裂痕正在扩大，NAND率先转弱，DRAM的韧性面临考验，硬盘（HDD）则有望走出不同行情。 据追风交易台消息，法国巴黎银行在12月14日的报告中称..."
-  },
-  {
-   "title": "马斯克：我创办OpenAI只是当作副业",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfnesf6483003.shtml",
-   "time": "12-26 11:05",
+   "title": "韩股2026年盘点：上半年暴涨下半年暴跌 年内涨幅几乎回吐殆尽",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpnkx9971710.shtml",
+   "time": "12-27 00:27",
    "media": "环球市场播报",
-   "intro": "SpaceX和特斯拉首席执行官埃隆·马斯克为自己在人工智能（AI）领域的贡献进行了辩护。他列举了旗下公司所取得的技术成就，并向业内竞争对手发起挑战..."
+   "intro": "韩国股市今年经历前所未有的大幅波动，上半年接连创下涨幅纪录，下半年却急转直下。 韩国综合股价指数（KOSPI）一度突破9000点大关，随后在全球主要股指中跌幅靠前..."
   },
   {
-   "title": "EDTA2钠（螯合剂）商品报价动态（2026-12-26）",
-   "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-26/doc-inkfnesf6457492.shtml",
-   "time": "12-26 11:02",
-   "media": "市场资讯",
-   "intro": "生意社12月26日讯交易商品牌/产地交货地最新报价EDTA2钠（螯合剂） 25kg 国标河南利维特化工科技有限公司国产河南省12900元/吨 （文章来源：生意社）"
-  },
-  {
-   "title": "次氯酸钙商品报价动态（2026-12-26）",
-   "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-26/doc-inkfnesc5876883.shtml",
-   "time": "12-26 11:01",
-   "media": "市场资讯",
-   "intro": "生意社12月26日讯交易商品牌/产地交货地最新报价次氯酸钙 国标河南利维特化工科技有限公司山东河南省6800元/吨 （文章来源：生意社）"
-  },
-  {
-   "title": "FHC7260商品报价动态（2026-12-26）",
-   "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-26/doc-inkfnesf6457484.shtml",
-   "time": "12-26 11:01",
-   "media": "市场资讯",
-   "intro": "生意社12月26日讯交易商品牌/产地交货地最新报价HDPE 注塑级 FHC7260上海捷钧塑料科技有限公司抚顺江苏省/苏州市10200元/吨 （文章来源：生意社）"
-  },
-  {
-   "title": "杨德龙：浅谈AI科技发展与估值泡沫的辩证关系",
-   "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-26/doc-inkfnerw6516012.shtml",
-   "time": "12-26 10:00",
-   "media": "新浪证券",
-   "intro": "当前科技到底有没有泡沫，应该用什么方法来衡量，市场的分歧比较大。看空的一方会认为这就是泡沫，看多的一方则会说业绩会消化估值。"
-  },
-  {
-   "title": "茅台来年加码代售制：采取赛马机制，渠道商佣金最高8%",
-   "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnesf6441286.shtml",
-   "time": "12-26 11:55",
-   "media": "21世纪经济报道",
-   "intro": "21财经12月26日电，12月26日，2027年贵州茅台酒全国渠道商会在贵阳举行。 21世纪经济报道记者从现场了解到，为推动渠道商向品牌运营商转型..."
-  },
-  {
-   "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
-   "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-26/doc-inkfnesc5856487.shtml",
-   "time": "12-26 09:58",
-   "media": "市场资讯",
-   "intro": "智通财经网 AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行（DB.US）认为，一旦AI资本开支显著降温，美国经济增速将逼近失速..."
+   "title": "Coinbase圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
+   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-27/doc-inkfpnmh6151429.shtml",
+   "time": "12-27 00:34",
+   "media": "智通财经APP",
+   "intro": "加密货币交易所Coinbase（COIN.US）遭黑客攻击，攻击者利用一处存款处理漏洞窃取公司现金。该公司首席安全官Jeff Lunglhofer证实..."
   }
  ],
  "hold_news": [],
