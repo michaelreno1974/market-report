@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30 20:06",
+ "date": "2026-12-31 01:12",
  "index": [
   {
    "name": "上证指数",
@@ -114,16 +114,16 @@
  ],
  "global": {
   "道琼斯": [
-   50455.9414,
-   -0.05
+   50095.2383,
+   -0.71
   ],
   "纳斯达克": [
-   24936.3321,
-   -0.61
+   24758.9867,
+   -0.71
   ],
   "标普500": [
-   7393.3999,
-   -0.34
+   7347.1899,
+   -0.63
   ],
   "恒生指数": [
    22425.24,
@@ -134,48 +134,19 @@
    1.119
   ],
   "美元/人民币": [
-   6.662,
+   6.6622,
    0
   ],
   "纽约黄金": [
-   3546.82,
+   3531.341,
    0
   ],
   "纽约原油": [
-   76.756,
+   76.725,
    0
   ]
  },
- "futures": [
-  {
-   "prod": "IF",
-   "main": "IF2703",
-   "net20": -12053,
-   "citic_net": 6561,
-   "citic_dnet": -289
-  },
-  {
-   "prod": "IH",
-   "main": "IH2703",
-   "net20": -7830,
-   "citic_net": 5066,
-   "citic_dnet": -1334
-  },
-  {
-   "prod": "IC",
-   "main": "IC2703",
-   "net20": -7815,
-   "citic_net": 4963,
-   "citic_dnet": 884
-  },
-  {
-   "prod": "IM",
-   "main": "IM2703",
-   "net20": -20172,
-   "citic_net": 7654,
-   "citic_dnet": 404
-  }
- ],
+ "futures": [],
  "picks": [
   {
    "code": "300779",
@@ -353,7 +324,7 @@
     "width": 19.07
    },
    "expma": {
-    "ema20": 22.391
+    "ema20": 22.39
    },
    "main_in_wan": -6347.0,
    "sector": "电子",
@@ -379,88 +350,88 @@
  },
  "news": [
   {
-   "title": "中国人保披露股东权益变动情况：财政部持股比例提升至62.53%",
-   "url": "https://finance.sina.com.cn/jryx/insurance/2026-12-30/doc-inkfxmkh1361040.shtml",
-   "time": "12-30 12:06",
-   "media": "金融一线",
-   "intro": "12月30日金融一线消息，中国人保发布公告称，公司于近日完成向特定对象发行A股普通股1，994，680，851股，每股面值人民币1.00元，发行价格为7.52元/股..."
-  },
-  {
-   "title": "2027年通胀：哪些欧洲国家物价上涨最快？",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxmiy9303766.shtml",
-   "time": "12-30 12:01",
+   "title": "Snapchat母公司Snap将支付最高5亿美元，和解各州儿童安全索赔",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9209476.shtml",
+   "time": "12-30 16:58",
    "media": "环球市场播报",
-   "intro": "预计 2027 年欧盟各地消费者价格涨幅将在 2.3% 至 4.4% 之间。欧盟委员会最新预测显示，哪些国家的家庭可能面临最大幅度的物价上涨。"
+   "intro": "Snap Inc． 是总部位于圣莫尼卡的 Snapchat 母公司，同意向 38 个州及哥伦比亚特区支付约 3.5 亿美元，总金额可能达到 5 亿美元。"
   },
   {
-   "title": "欧股有望录得4月以来最佳月度表现 市场关注美联储会议纪要",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxmke0775803.shtml",
-   "time": "12-30 11:59",
+   "title": "Snap同意支付最高5亿美元 就儿童使用社交媒体问题达成和解",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxw5051547.shtml",
+   "time": "12-30 16:53",
    "media": "环球市场播报",
-   "intro": "周三，欧洲股市小幅上涨，医疗保健和化工股领涨。投资者等待美联储政策会议纪要，并评估与古巴相关的紧张局势。欧洲股市有望录得 4 月以来最大月度涨幅。"
+   "intro": "Snap同意支付最高5亿美元，作为与一个由各州总检察长组成的联盟就涉及儿童和青少年使用Snapchat一案达成的和解的一部分。"
   },
   {
-   "title": "意大利消费者信心跌至四年低点，企业信心回升",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxmke0773130.shtml",
-   "time": "12-30 11:54",
+   "title": "Rubrik首席执行官警告：AI网络攻击将引发2027年“清算”，部分企业可能消亡",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxw5050502.shtml",
+   "time": "12-30 17:06",
    "media": "环球市场播报",
-   "intro": "意大利国家统计局（ISTAT）周三公布，12 月意大利消费者信心意外下滑至四年多来最低水平，而企业信心有所上升。这一数据对欧元区第三大经济体的前景发出了喜忧参半的信号。..."
+   "intro": "有些公司可能无法挺过下一次网络攻击。 这是 Rubrik 首席执行官 Bipul Sinha 发出的直白警告。他认为，随着人工智能让黑客行动更快、打击更重..."
   },
   {
-   "title": "3连20%涨停，存在重大退市风险！这只A股，停牌核查！",
-   "url": "https://finance.sina.com.cn/stock/roll/2026-12-30/doc-inkfxmka5148646.shtml",
-   "time": "12-30 11:56",
-   "media": "证券时报",
-   "intro": "*ST航图（688066）12月30日晚间发布公告称，公司股价自12月28日以来连续3个交易日涨幅较大，鉴于公司存在重大退市风险，投资者较为关注，为维护投资者利益..."
-  },
-  {
-   "title": "威海银行：22亿元无固定期限资本债券发行完毕",
-   "url": "https://finance.sina.com.cn/jryx/bank/2026-12-30/doc-inkfxmka5143680.shtml",
-   "time": "12-30 11:49",
-   "media": "金融一线",
-   "intro": "12月30日金融一线消息，威海银行发布公告称，该行已在全国银行间债券市场成功发行威海银行股份有限公司2026年无固定期限资本债券（“本期债券”）。"
-  },
-  {
-   "title": "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxmiy9294725.shtml",
-   "time": "12-30 11:46",
+   "title": "欧洲债市：国债基本持平 油气价格下跌推动短债跑赢",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxy0675485.shtml",
+   "time": "12-30 16:40",
    "media": "环球市场播报",
-   "intro": "英伟达等科技巨头将推动首批商业规模的太空 AI 算力升空；SpaceX 的发展与稀缺性将带动新一代太空初创公司及并购潮。 1． SpaceX 带动太空经济投资突破 1000 亿美元 Space..."
+   "intro": "欧洲债券在2026年最后一个完整交易日基本持平，随着石油和天然气价格下跌，短期债券表现相对较好。 市场： 德国国债收益率基本持平于3.29%； 德国国债期货跌8.00点至122..."
   },
   {
-   "title": "威海银行：变更注册资本获核准，注册资本增至68.69亿元",
-   "url": "https://finance.sina.com.cn/jryx/bank/2026-12-30/doc-inkfxmke0766290.shtml",
-   "time": "12-30 11:44",
-   "media": "金融一线",
-   "intro": "12月30日金融一线消息，威海银行发布公告称，近日收到《山东金融监管局关于威海银行股份有限公司变更注册资本的批复》（鲁金覆〔2026〕522 号）..."
+   "title": "特斯拉或将迎来2022年以来最大年度跌幅",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9202103.shtml",
+   "time": "12-30 16:42",
+   "media": "环球市场播报",
+   "intro": "特斯拉预计将以低迷表现结束 2026 年。截至周二收盘，其股价年内下跌近 15%。若这一跌幅保持不变，2026 年将成为特斯拉自 2010 年上市以来第二差的年份..."
   },
   {
-   "title": "上半年狂飙、下半年回撤，公募反思如何应对极端行情考验",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxmiy9292287.shtml",
-   "time": "12-30 11:48",
-   "media": "界面",
-   "intro": "界面新闻记者 | 杜萌  2026年即将结束，但今年的公募冠军似乎已没有悬念。 Wind数据显示，截至2026年12月28日，杨宗昌管理的易方达供给改革和易方达产业机遇2026年以来回报..."
+   "title": "全球航运ETF今年大涨",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1247396.shtml",
+   "time": "12-30 16:23",
+   "media": "环球市场播报",
+   "intro": "BOAT 今年涨幅显著。 截至目前，该基金年内上涨近 58%。ECO、FRO、INSW 和 NAT 等成分股表现强劲，年内涨幅均超过一倍。"
   },
   {
-   "title": "对上海商业地产后续如何判断？沪农商行相关负责人回应",
-   "url": "https://finance.sina.com.cn/jryx/bank/2026-12-30/doc-inkfxmiy9290863.shtml",
-   "time": "12-30 11:42",
-   "media": "金融一线",
-   "intro": "12月30日金融一线消息，沪农商行发布投资者关系活动记录表，根据记录表，相关负责人就今年房地产不良率有所提升的主要原因，对上海商业地产后续如何判断的问题发表观点。"
+   "title": "网络安全ETF周三继续刷新盘中历史新高",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1246841.shtml",
+   "time": "12-30 16:22",
+   "media": "环球市场播报",
+   "intro": "BUG 上涨超过 6%，HACK 上涨超过 5%，CIBR 上涨 4.5%。 包括 Rubrik、Rapid7、SentinelOne、OneSpan、Cloudflare、Okta、Palo Alto Networks、Fortinet..."
   },
   {
-   "title": "年末收官观望浓，A股震荡分化，顺周期红利领涨| 华宝基金3A日报（2026.12.30）",
-   "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-30/doc-inkfxmke0760503.shtml",
-   "time": "12-30 11:36",
-   "media": "新浪基金",
-   "intro": ""
+   "title": "Anthropic切断SpaceX和特斯拉员工对其模型访问权限",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1243332.shtml",
+   "time": "12-30 16:20",
+   "media": "环球市场播报",
+   "intro": "马斯克旗下SpaceX的员工秘密使用Anthropic的人工智能（AI）模型训练自家竞争性产品，直到这家Claude开发商切断了它们的访问权限。"
   },
   {
-   "title": "黄力晨:美联储鹰派紧缩预期 继续压制黄金价格",
-   "url": "https://finance.sina.com.cn/money/nmetal/hjfx/2026-12-30/doc-inkfxmka5134394.shtml",
-   "time": "12-30 11:36",
-   "media": "市场资讯",
-   "intro": "昨日周二我们认为，市场对美联储进一步收紧政策的预期，支撑美元与美债收益率，这继续压制黄金价格，因此操作上建议大家，上方压力关注3612和3640美元，若能进一步反弹..."
+   "title": "克里姆林宫：俄乌或于1月在阿布扎比举行新一轮和谈",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1241492.shtml",
+   "time": "12-30 16:08",
+   "media": "环球市场播报",
+   "intro": "俄罗斯总统普京与美国总统特朗普通话后，克里姆林宫助理乌沙科夫在俄官方媒体发布的录音中表示，俄罗斯和乌克兰可能于明年1月在阿布扎比举行新一轮和平谈判。"
+  },
+  {
+   "title": "SpaceX重挫3% 据报其偷偷使用Anthropic模型来训练Grok",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1238675.shtml",
+   "time": "12-30 16:01",
+   "media": "环球市场播报",
+   "intro": "SpaceX股价一度下跌3.4%，创12月7日以来最大盘中跌幅，此前有报道称，SpaceX工程师使用Anthropic的人工智能模型训练聊天机器人Grok。"
+  },
+  {
+   "title": "EIA：美国上周原油库存增加496万桶 预估中值为增加50万桶",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxw5030908.shtml",
+   "time": "12-30 15:57",
+   "media": "环球市场播报",
+   "intro": "美国能源信息管理局（EIA）库存报告还显示，上周其他变动如下： 汽油库存减少46.3万桶，预估为增加200万桶 馏分油库存增加438.3万桶..."
+  },
+  {
+   "title": "意大利遭遇的网络攻击数量激增 大选前网络安全担忧升温",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxw5029962.shtml",
+   "time": "12-30 15:53",
+   "media": "环球市场播报",
+   "intro": "意大利政府官员表示，过去三个月该国遭遇的网络攻击数量为去年同期的十倍以上，并警告称关键行业面临系统性风险。 意大利总理梅洛尼办公室周三在该国情报和网络安全部门负..."
   }
  ],
  "hold_news": [],
